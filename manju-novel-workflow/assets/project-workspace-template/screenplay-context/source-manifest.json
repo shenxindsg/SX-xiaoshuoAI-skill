@@ -1,0 +1,12 @@
+{
+  "authority_order": [
+    "user_latest_confirmation",
+    "canon/decisions/decision-log.md",
+    "canon/knowledge/",
+    "canon/indexes/",
+    "novel/",
+    "source/"
+  ],
+  "sources": [],
+  "note": "Add sources with path, status, scope, and date before screenplay work."
+}

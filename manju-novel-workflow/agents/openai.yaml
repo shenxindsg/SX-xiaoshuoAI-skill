@@ -1,0 +1,4 @@
+interface:
+  display_name: "漫剧小说创作工作流"
+  short_description: "AI分步引导的单模型漫剧小说结构、正文与编剧创作工作流。"
+  default_prompt: "请使用 $manju-novel-workflow 先诊断我提供的小说材料，再用三选一逐步引导我创作。"

@@ -1,0 +1,8 @@
+{
+  "project_name": "未命名小说项目",
+  "mode": "single-model-offline",
+  "current_source_status": "unconfirmed",
+  "novel_path": "novel/",
+  "canon_path": "canon/",
+  "screenplay_context_path": "screenplay-context/"
+}
